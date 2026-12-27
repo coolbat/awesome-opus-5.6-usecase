@@ -14,7 +14,7 @@ A curated gallery of **public Claude Opus 5.6 use cases** — playable games, in
 
 **Claude Opus 5.6** launched on **2026-12-21** alongside Claude Sonnet 5.6. This list tracks public use cases: real demos, builds, tests and workflows that explicitly use Opus 5.6. Pure news reposts, rumors and Sonnet-only examples are left out. A few entries from 2026-12-18 to 12-20 come from pre-release or early access and are marked inline.
 
-**270 entries** · **Last updated 2026-12-26** · X likes as of 2026-12-26 (Asia/Shanghai). Within each section, X entries are ordered by likes (highest first); non-X sources follow.
+**300 entries** · **Last updated 2026-12-27** · X likes as of 2026-12-27 (Asia/Shanghai). Within each section, X entries are ordered by likes (highest first); non-X sources follow.
 
 ---
 
@@ -93,7 +93,7 @@ Official announcements, official demos, and the launch-day Hacker News threads. 
 
 ## Interactive 3D & Games
 
-Playable games and interactive 3D worlds built with Opus 5.6. Live links included when publicly hosted. 68 entries.
+Playable games and interactive 3D worlds built with Opus 5.6. Live links included when publicly hosted. 85 entries.
 
 - [Playable 3v3 browser shooter in 3 hours](https://x.com/higgsfield_ai/status/2136174087902748699) — @higgsfield_ai — Playable 3v3 3D shooter built in ~3 hours with Claude Opus 5.6 and Higgsfield MCP; Opus wrote the game logic, movement physics and combat mechanics while Three.js renders real-time 3D in the browser. (8,487 likes)  
   *用 Opus 5.6 与 Higgsfield MCP 约 3 小时做出的浏览器可玩 3v3 3D 射击游戏（Three.js 实时渲染）。*
@@ -103,18 +103,36 @@ Playable games and interactive 3D worlds built with Opus 5.6. Live links include
   *Opus 5.6 纯代码一次生成的赛车模拟。*
 - [Playable WebGPU skateboarding game](https://x.com/higgsfield_ai/status/2136478641848463818) — @higgsfield_ai — Browser skateboarding game running on Three.js and WebGPU: Opus 5.6 wrote the game logic, movement physics and trick system while Higgsfield MCP generated characters, textures and environmental assets. (2,994 likes)  
   *基于 Three.js + WebGPU 的浏览器可玩滑板游戏：Opus 5.6 负责逻辑、物理与招式系统，Higgsfield MCP 生成美术资产。*
+- [Dune-inspired sandworm riding browser game](https://x.com/Haruk9an/status/2135792183231869316) — @Haruk9an — First-person Dune-inspired browser game with giant sandworm riding, grappling hooks, sandstorms and a full sandworm boss fight. (1,803 likes)  
+  *沙丘风格浏览器游戏：第一人称骑乘巨型沙虫、抓钩、沙尘暴与完整沙虫 Boss 战。*
 - [Ruhrside — open-world hometown sandbox](https://x.com/felixrieseberg/status/2135104418165211159) — @felixrieseberg — An open-world browser sandbox of the author's hometown Mülheim an der Ruhr, built with Opus 5.6: walk, drive, sail and fly. (1,652 likes) **[Live demo](https://ruhrside.com)**  
   *用 Opus 5.6 把作者德国老家做成开放世界沙盒。*
+- [Time-stop explosion game in Unreal Engine 5](https://x.com/Haruk9an/status/2136492708415889422) — @Haruk9an — Unreal Engine 5 game built with Opus 5.6 where you freeze time mid-explosion with telekinesis, black holes, a collapsing crane and a city-rewind button. (1,571 likes)  
+  *UE5 时间暂停游戏：爆炸瞬间定格时间，支持念力操控、黑洞、倒塌吊车与整城倒带。*
+- [Giant-in-a-modern-city destruction browser game](https://x.com/Haruk9an/status/2136114867782434920) — @Haruk9an — First-person browser destruction game where you play as a giant in a modern city, throwing cars and grabbing helicopters mid-air. (1,417 likes)  
+  *现代城市巨人破坏浏览器游戏：第一人称投掷汽车、凌空抓取直升机。*
 - [AAA-level open-world game pipeline](https://x.com/higgsfield_ai/status/2135126951614689371) — @higgsfield_ai — Opus 5.6 + Higgsfield MCP + Blender + Unreal Engine: assets generated, reconstructed as 3D models in Blender, then assembled into an open-world game. (1,374 likes)  
   *结合 MCP、Blender 与虚幻引擎搭建的开放世界游戏。*
 - [3D browser game in under 3 hours (Three.js)](https://x.com/premwomp/status/2136356051473871133) — @premwomp — Playable 3D game built in under 3 hours with Opus 5.6 and Three.js, using no Unreal Engine and no Blender. (1,219 likes)  
   *不用虚幻引擎和 Blender，仅靠 Opus 5.6 + Three.js 在 3 小时内做出的可玩 3D 游戏。*
+- [Ocean-splitting browser game](https://x.com/Haruk9an/status/2136225898080989487) — @Haruk9an — Browser game where you split the ocean bare-handed, surf between walls of water, lift whales and summon water tornadoes. (855 likes)  
+  *徒手劈海浏览器游戏：在水墙间冲浪、举起鲸鱼并召唤水龙卷。*
+- [Playable 3D Jerusalem in the browser](https://x.com/HodTzdaka/status/2136456780393615661) — @HodTzdaka — Three.js + TypeScript browser build of Jerusalem with 22,869 buildings, 1,082 km of streets and paths, 128,022 trees and 55,148 parked cars; ride or fly across the city. (663 likes)  
+  *Three.js + TypeScript 浏览器 3D 耶路撒冷：含 22,869 栋建筑、1,082 公里街道与 12.8 万棵树，可骑行或俯瞰飞行。*
 - [Snowbody — snowboarding with your body](https://x.com/maxleiter/status/2135110195638628677) — @maxleiter — A snowboarding game made with Opus 5.6 as a Claude artifact that uses the camera, so you steer by leaning. (554 likes) **[Live demo](https://claude.ai/artifact/RcbnU7bwzvEfy3DLerYxSz)**  
   *用摄像头体感操控的滑雪游戏。*
+- [First-person liminal-space survival game](https://x.com/AravSrinivas/status/2136358465413234784) — @AravSrinivas — Browser-based first-person survival game across ten interconnected liminal spaces built on Perplexity Computer by Astra 6.3 and Opus 5.6 agents, with a custom C++/CUDA path tracer for five-bounce GI. (543 likes)  
+  *Astra 6.3 与 Opus 5.6 多智能体打造的十个互联阈限空间第一人称生存游戏，含自研 C++/CUDA 路径追踪烘焙。*
 - [Entire city in one Blender scene](https://x.com/axultan/status/2135136532034093296) — @axultan — 148 million tokens spent building an entire city in a single Blender scene: 10,960 objects, 29 million triangles, 2,231 lights, with Opus 5.6 for code. (463 likes)  
   *在单个 Blender 场景中搭建整座城市。*
 - [Unity Montreal office rebuilt](https://x.com/unitygames/status/2135103153339056189) — @unitygames — Unity's team rebuilt their Montreal office and surroundings as a real-time 3D demo with Opus 5.6, interiors matching exteriors. (376 likes)  
   *Unity 团队用 Opus 5.6 重建蒙特利尔办公室实时 3D 演示。*
+- [Skybreak futuristic racing game](https://x.com/terhechte/status/2136529114940977490) — @terhechte — Fast-paced F-Zero-style futuristic racing game with Mario Kart-style power-ups that Opus 5.6 iterated on for 30 hours. (372 likes)  
+  *Opus 5.6 耗时 30 小时打造的 F-Zero 风格未来高速竞速游戏，带马里奥赛车式道具。*
+- [El Capitan free-solo climbing game](https://x.com/jakeackerm/status/2136961791557001621) — @jakeackerm — Open-source photorealistic climbing game where you free-solo El Capitan, built in 12 hours with Opus 5.6. (347 likes)  
+  *耗时 12 小时打造的写实徒手攀登酋长岩开源游戏，抓错一个岩点即坠落。*
+- [Alpine Viper F-16 web flight simulator](https://x.com/davidtopolansky/status/2136737979607769545) — @davidtopolansky — Custom Three.js and WebGL2 F-16 flight sim with flight physics, custom shaders and live-generated jet audio ([live demo](https://alpine-viper.pages.dev)). (331 likes)  
+  *基于 Three.js + WebGL2 的 F-16 网页飞行模拟器，含自研飞行物理、着色器与实时喷气音效。*
 - [Standing Rain — FPS in 48 minutes](https://x.com/RezAIT00/status/2135112945306857615) — @RezAIT00 — A first-person shooter made by three Opus 5.6 xhigh subagents in 48 minutes. (316 likes) **[Live demo](https://rezait00.github.io/)**  
   *三个 Opus 5.6 子代理 48 分钟做出的第一人称射击游戏。*
 - [Night Cruise — 3D Nightscape racing game](https://x.com/laurgrowth/status/2135405034997506299) — @laurgrowth — One-prompt 3D nightscape racing game built from scratch with Opus 5.6 in 20 minutes, playable in the browser. (264 likes) **[Live demo](https://aff.laurgrowth.com/night-cruise/)**  
@@ -137,8 +155,14 @@ Playable games and interactive 3D worlds built with Opus 5.6. Live links include
   *两小时做出的浏览器类魂游戏。*
 - [RDR2-inspired browser game in 100% code](https://x.com/DhruvvSaroha/status/2135776897229640100) — @DhruvvSaroha — A Red Dead Redemption 2–inspired game built with Opus 5.6 in 13 hours, 100% code, running directly in the browser. (98 likes)  
   *Opus 5.6 用 13 小时纯代码打造的类《荒野大镖客 2》浏览器游戏。*
+- [1 MB colored-pencil 3D flight simulator](https://x.com/vib3coded/status/2136805654270505278) — @vib3coded — Three.js + WebGL2 colored-pencil 3D flight sim (3 fighter jets, 7 modes, three 41×41 km maps, 120 Hz physics) built in 29 minutes for $12.86. (88 likes)  
+  *仅 1 MB 的彩铅风格 3D 飞行模拟器：3 架战机、7 种模式、3 张 41×41 公里地图，耗时 29 分钟、花费 $12.86。*
+- [Vrep online multiplayer browser game](https://x.com/DevoidSloth/status/2136317379118256131) — @DevoidSloth — Full free-to-play browser game with solo and online multiplayer built with Opus 5.6 ([live demo](https://www.vrep.org/)). (83 likes)  
+  *用 Opus 5.6 打造的免费网页完整游戏，支持单人与在线多人联机。*
 - [Entire city of Warsaw recreated in raw WebGPU](https://x.com/MehowLipa/status/2136079624207798477) — @MehowLipa — Recreated Warsaw in raw WebGPU with Opus 5.6—ride a bike, take a taxi, and explore the city at sunset on a 2020 MacBook Air M1 with no Three.js, Unity, or Unreal Engine. (80 likes)  
   *Opus 5.6 用原生 WebGPU（无 Three.js/Unity/虚幻）复刻华沙全城，可骑车、打车看日落，M1 MacBook Air 流畅运行。*
+- [Burnout-style 8-player online racing game](https://x.com/argofowl/status/2136441045751857510) — @argofowl — Browser-based Burnout-style racing game with 8-player online multiplayer built with Opus 5.6 in 21 hours (Astra for music and SFX). (75 likes)  
+  *21 小时用 Opus 5.6 做出的火爆狂飙风格网页赛车游戏，支持 8 人在线联机。*
 - [Joseon-era Korea third-person action game in Unreal Engine](https://x.com/chongdashu/status/2135728259220578581) — @chongdashu — A Batman-style third-person action game set in Joseon-era Korea built with Claude Opus 5.6 and Unreal Engine, featuring an ink-brush shader and swordplay. (65 likes)  
   *用 Opus 5.6 与虚幻引擎制作的朝鲜时代第三人称动作游戏，含水墨笔触着色器与剑术战斗。*
 - [Fold Town — papercraft 3D town builder (PixiJS 3D + WebGPU)](https://x.com/PixiJS/status/2135899952169763082) — @PixiJS — Townscaper-inspired papercraft 3D builder one-shotted in ~1 hour with Opus 5.6 on PixiJS 3D, WebGPU, GSAP, Klipp and navcat. (54 likes) **[Live demo](https://goodstuff.pixijs.io/fold-town/)**  
@@ -155,6 +179,8 @@ Playable games and interactive 3D worlds built with Opus 5.6. Live links include
   *用 Opus 5.6 单个简单提示词一次生成的 Outlast 风格第一人称恐怖游戏。*
 - [3D Santa simulator in the browser](https://x.com/N1njaCodex/status/2136509331747319996) — @N1njaCodex — Browser-based 3D Santa simulator built with Claude Opus 5.6 in 22 minutes for $7.45. (29 likes)  
   *用 Opus 5.6 花费 22 分钟、$7.45 做出的浏览器 3D 圣诞老人模拟器。*
+- [Blade Lab first-person samurai browser game](https://x.com/Haruk9an/status/2136934086082257165) — @Haruk9an — First-person browser samurai game with real-time slicing physics, bullet time, archery and sword duels ([live demo](https://blade-lab.pages.dev/)). (29 likes)  
+  *第一人称武士浏览器游戏，含实时切割物理、子弹时间、射箭与剑术决斗。*
 - [Classic school-desk game rebuilt in 2 minutes](https://x.com/MeganTec/status/2136157773352378387) — @MeganTec — Opus 5.6 rebuilt a classic nostalgic school-desk game as a playable web game in 2 minutes. (28 likes)  
   *Opus 5.6 两分钟复刻的怀旧课桌小游戏，打开即玩。*
 - [Cloudfall — Zelda-like 3D browser game (Opus 5.6 + Astra 6.3 swarm)](https://x.com/q_yeon_gyu_kim/status/2135530031732715714) — @q_yeon_gyu_kim — Playable Zelda-like 3D adventure game with no game engine, no external assets and no audio files, built via an Opus 5.6 + GPT-6.3 Astra agent swarm on omo.dev. (27 likes) **[Live demo](https://cloudfall.code-yeon-gyu.workers.dev)**  
@@ -163,12 +189,16 @@ Playable games and interactive 3D worlds built with Opus 5.6. Live links include
   *用 Opus 5.6 + Three.js + Blender 打造的写实级 3D 扑克世界与渲染引擎，无需下载浏览器直玩。*
 - [Ukiyo-e style 3D racing game](https://x.com/N1njaCodex/status/2135129312168735103) — @N1njaCodex — A 3D racing game in Japanese ukiyo-e style, JavaScript + Three.js, all graphics, animation and music generated by code; 31 minutes. (24 likes)  
   *浮世绘风格的 3D 赛车游戏。*
+- [SIDECUT browser snowboarding game](https://x.com/super__regional/status/2136914241374589133) — @super__regional — Snowboarding in the browser built with Opus 5.6, Three.js, WebGL2 and real elevation data. (21 likes)  
+  *结合真实高程数据与 Three.js / WebGL2 打造的网页单板滑雪游戏。*
 - [SOUTHBOUND — 3D NYC goose flight game](https://x.com/degens/status/2135423446343459079) — @degens — 3D game set across New York City where you play as a goose flying south before winter, featuring 112 real species, built with Claude Opus 5.6. (18 likes)  
   *用 Claude Opus 5.6 制作的 3D 纽约大雁南飞游戏，包含 112 种真实物种。*
 - [Yosemite Tunnel View at any minute](https://x.com/martinamps/status/2135112393177075749) — @martinamps — Yosemite's Tunnel View lit by the real position of sun, moon and stars at any minute of any year. (17 likes) **[Live demo](https://claude.ai/artifact/UquSAQqgiZgncgCf52y9gn)**  
   *任意时刻光照下的优胜美地隧道观景点。*
 - [1px alignment eye-test game for designers](https://x.com/MatoToushi/status/2136222725819752757) — @MatoToushi — Interactive browser game built with Claude Opus 5.6 that tests how small a pixel misalignment (down to 1px) designers can spot. (15 likes)  
   *用 Opus 5.6 制作的面向设计师的像素级（1px 偏移）眼力测试小游戏。*
+- [Flyable Three.js spaceport and starship world](https://x.com/Imloulou/status/2136762629930578345) — @Imloulou — Pure Three.js playable world where you launch a ship into orbit, walk around inside and swap parts, built by Opus 5.6 and GPT-6.3 Astra agents in T3 Code. (14 likes)  
+  *纯 Three.js 可玩星港世界：驾船升空入轨、舱内行走与更换部件，由 Opus 5.6 与 Astra 6.3 协同构建。*
 - [Waterfall Quest: Opus 5.6 vs Astra 6.3](https://x.com/maxbittker/status/2135126898409648208) — @maxbittker — Both models attempted Waterfall Quest; Astra gave up after its second death, Opus 5.6 died four times but completed the quest. (13 likes)  
   *两个模型挑战 Waterfall Quest，Opus 5.6 最终完成。*
 - [Red Alert-inspired 3D real-time strategy game](https://x.com/os_orabi/status/2136503141419876741) — @os_orabi — Full 3D strategy game inspired by Red Alert built with Claude Opus 5.6, converting AI-generated building reference images into in-game 3D structures. (13 likes)  
@@ -177,10 +207,14 @@ Playable games and interactive 3D worlds built with Opus 5.6. Live links include
   *Opus 5.6 写核心逻辑 + Gemini Neon 做美术的 Godot 和风可玩 FPS 游戏（含无人机与 Boss 战）。*
 - [Cyberpunk dragon-slaying browser game ("Zhanlong")](https://x.com/FuSheng_0306/status/2136097769337278654) — @FuSheng_0306 — Hands-on build test creating a cyberpunk samurai motorcycle chase and mech-dragon boss fight directly in the browser (scenes, combat choreography, and music by Opus 5.6). (13 likes)  
   *实测用 Opus 5.6 纯网页做出赛博朋克武士追逐与斩龙 Boss 战游戏（含场景、动作与配乐）。*
+- [Crowdsourced tiny 3D world](https://x.com/AsumaCodes/status/2136874840934273300) — @AsumaCodes — Interactive 3D world populated from user replies, built from first prompt to live site in 48 minutes ([live demo](https://world.asumacodes.xyz)). (13 likes)  
+  *48 分钟从零上线的众包微型 3D 世界，把网友回复实时变成可飞行探索的场景。*
 - [Game level upgraded to 3D](https://x.com/JaqubAjmal/status/2135127101376221368) — @JaqubAjmal — The author upgraded a level in their own game with Opus 5.6 and says the graphics improved dramatically. (11 likes)  
   *作者用 Opus 5.6 升级自己游戏的关卡画面。*
 - [Driving-through-a-tornado browser game](https://x.com/ektelligence/status/2136556570490343688) — @ektelligence — Playable 3D driving game featuring a live tornado encounter, built with Opus 5.6. (10 likes)  
   *用 Opus 5.6 制作的可玩 3D 驾车穿越龙卷风游戏。*
+- [Browser F1-style racing game](https://x.com/ishaan_mittal_/status/2136363174714896833) — @ishaan_mittal_ — Multi-agent browser F1 racing game where Opus 5.6 handled Blender 3D art, website, mobile controls and testing alongside GPT Ada and fal. (10 likes)  
+  *多智能体协作的网页 F1 赛车游戏，Opus 5.6 负责 Blender 3D 美术、网站、手机操控与测试。*
 - [Tire Money — car drifting game](https://x.com/MaybeFlorent/status/2135116987042824579) — @MaybeFlorent — A car drifting game Opus 5.6 made from a single prompt. (9 likes) **[Live demo](https://tire-money.vercel.app/)**  
   *单条提示词生成的汽车漂移游戏。*
 - [Kraken Escape](https://x.com/oguzsai/status/2135133863798317339) — @oguzsai — A Three.js game made from one prompt to Opus 5.6 High, taking over an hour. (8 likes)  
@@ -235,10 +269,12 @@ Playable games and interactive 3D worlds built with Opus 5.6. Live links include
 
 ## 3D scenes & simulations
 
-3D scenes, simulations and visual builds made with Opus 5.6. 33 entries.
+3D scenes, simulations and visual builds made with Opus 5.6. 36 entries.
 
 - ["Opus 5.6 made a thing"](https://x.com/theo/status/2135100311656366451) — @theo — Theo's launch-day video post: "I made a thing (well, Opus 5.6 made a thing)"; also submitted to HN. (3,109 likes)  
   *Theo 发布当天的视频作品帖。*
+- [3D honeybee life simulation (C++ / CUDA / OptiX)](https://x.com/AravSrinivas/status/2136854512023507365) — @AravSrinivas — Hardware-accelerated 3D honeybee simulation built without a game engine by a swarm of Astra 6.3 and Opus 5.6 agents on Perplexity Computer. (1,160 likes)  
+  *无需游戏引擎，由 Astra 6.3 与 Opus 5.6 智能体群用 C++、CUDA 与 NVIDIA OptiX 打造的 3D 蜜蜂生态模拟。*
 - ["This is not a video" Opus 5.6 creation](https://x.com/RezAIT00/status/2135098378572976608) — @RezAIT00 — A launch-day Opus 5.6 creation the author stresses is rendered, not a generated video. (1,155 likes)  
   *作者强调是渲染而非视频模型生成的作品。*
 - [500 nested city snow globes](https://x.com/edwinarbus/status/2135116148907888835) — @edwinarbus — Mini-models of 500 cities as explorable snow globes nested within one another, each with its own style and material. (702 likes)  
@@ -251,6 +287,8 @@ Playable games and interactive 3D worlds built with Opus 5.6. Live links include
 
 3D scenes, simulations and visual builds made with Opus 5.6. 3. (428 likes)  
   *纯 Three.js 的猎鹰俯冲捕兔第一视角。*
+- [Arctic wolves 5-million-strand fur simulation](https://x.com/AravSrinivas/status/2136510272278008137) — @AravSrinivas — 3D Arctic wolf fur mechanics and physics simulation (~5M strands with wind, inertia and wet hair) built by Astra 6.3 and Opus 5.6 agents. (233 likes)  
+  *约 500 万根毛发的北极狼 3D 毛发物理模拟（含风力、惯性与湿发效果），由 Astra 6.3 与 Opus 5.6 协同完成。*
 - [City-scale day-night environmental simulation](https://x.com/higgsfield_ai/status/2136527590374494555) — @higgsfield_ai — Densely populated cityscape environmental simulation testing Opus 5.6's spatial and temporal consistency across a full day-night cycle with Higgsfield MCP. (223 likes)  
   *Opus 5.6 + Higgsfield MCP 城市级环境模拟，实测完整昼夜循环下的时空一致性。*
 - [Notre-Dame 861-year architectural evolution in one Blender scene](https://x.com/higgsfield_ai/status/2136191098460528717) — @higgsfield_ai — Claude Opus 5.6 + Higgsfield MCP + Blender rebuilt Notre-Dame from the ground up in a single 3D scene spanning 861 years of architectural evolution, destruction, and restoration. (161 likes)  
@@ -277,6 +315,8 @@ Playable games and interactive 3D worlds built with Opus 5.6. Live links include
 
 ---.12, vs 22 min and $4.38 for Opus 5.5. (21 likes)  
   *无自检条件下做出的纽约雪花球，并与 5.5 对比。*
+- [Blender-like browser 3D scene in Three.js + GLSL](https://x.com/0xpasan/status/2136833566931878381) — @0xpasan — JavaScript, Three.js, custom GLSL shaders and WebGL2 scene (with Python for models and sound) pushing browser rendering toward Blender. (17 likes)  
+  *用 Three.js、自定义 GLSL 着色器与 WebGL2 在浏览器中逼近 Blender 级渲染效果。*
 - [87-part interactive mechanical watch in the browser](https://x.com/AsumaCodes/status/2136199573991481479) — @AsumaCodes — Browser mechanical watch built with Claude Opus 5.6 where the hands move strictly via gear physics; remove any of its 87 parts (such as the pallet fork) to see what breaks. (11 likes)  
   *用 Opus 5.6 打造的 87 个零件浏览器机械表仿真，指针完全由齿轮驱动，拆掉任意零件可观察故障。*
 - [Flyable 3D Bosphorus, 5.6 vs 5.5](https://x.com/algorizmalabs/status/2135130959527768276) — @algorizmalabs — Opus 5.6 vs Opus 5.5 on a single prompt asking for a 3D Bosphorus you can fly over, all Three.js code, no Blender. (10 likes)  
@@ -313,12 +353,14 @@ Playable games and interactive 3D worlds built with Opus 5.6. Live links include
 
 ## Creative coding / films / animation
 
-Films, motion graphics, explainers and code-rendered videos made with Opus 5.6. 54 entries.
+Films, motion graphics, explainers and code-rendered videos made with Opus 5.6. 59 entries.
 
 - [The world through the eyes of a Squirrel (v2, 100% Python)](https://x.com/DanielZambrini/status/2135352552531108343) — @DanielZambrini — Single-prompt short film in 2,479 lines of Python across 28 scripts — no AI video generation, no downloaded 3D assets, no photos and no prerecorded audio. (8,218 likes)  
   *单提示词生成的 100% 纯代码松鼠视角短片（28 个脚本共 2,479 行 Python），无视频生成模型、无外部 3D 素材、无实拍图与预录音频。*
 - [Motion graphics showcase by Opus 5.6](https://x.com/athrix_codes/status/2135646790628389208) — @athrix_codes — Viral motion graphics video showcase demonstrating Opus 5.6's coded animation quality. (2,149 likes)  
   *在 X 上爆火的 Opus 5.6 编程动态图形（Motion Graphics）演示视频。*
+- [50-second sci-fi horror short (Opus 5.6 + Higgsfield Kling 4.5)](https://x.com/adilinthewild/status/2136590317595869476) — @adilinthewild — 50-second sci-fi horror film using Opus 5.6 for shot planning and prompt engineering alongside Higgsfield MCP, Soul Cinema and Kling 4.5 Preview. (1,901 likes)  
+  *Opus 5.6 负责分镜规划与提示词工程，结合 Higgsfield MCP、Soul Cinema 与 Kling 4.5 打造的 50 秒科幻恐怖短片。*
 - [Fluid pixel-art combat animations with 3D rigging in code](https://x.com/hakimieiqbal/status/2135708835759210558) — @hakimieiqbal — One day of vibe coding with Opus 5.6 generating character sprites, body parts, 3D rigging and fluid pixel-art combat movesets purely in code (no image generation model). (1,336 likes)  
   *用 Opus 5.6 一天做出的流畅像素风战斗动画：不用生图模型，直接用代码生成角色精灵、身体部件与 3D 骨骼绑定。*
 - [Higgsfield x Claude Opus 5.6 CGI & VFX demo](https://x.com/higgsfield/status/2136139859010154809) — @higgsfield — CGI and VFX pipeline driven by Claude Opus 5.6 via Higgsfield MCP: 3D asset generation, camera and lighting setup, destruction/smoke/fire simulation, and facial rigging and animation. (858 likes)  
@@ -345,6 +387,8 @@ Films, motion graphics, explainers and code-rendered videos made with Opus 5.6. 
   *基于安全报告创作的交互式短片，片尾可与 Opus 5.6 自行用诗歌训练出的 60 万参数子模型对话。*
 - [One-shot motion graphics in under 5 min](https://x.com/DamianoNotes/status/2135144344218734999) — @DamianoNotes — A motion-graphics piece Opus 5.6 one-shotted in under 5 minutes. (102 likes)  
   *不到 5 分钟一次生成的动态图形。*
+- [Asylum Zero: overnight sci-fi horror cinematics & UE5 FPS level](https://x.com/Diesol/status/2136945243694203264) — @Diesol — Overnight pipeline from sketchbook notes to 1080p Blender Cycles cinematics, custom Python destruction solver and a playable Unreal Engine 5.9 FPS level. (99 likes)  
+  *通宵自动化管线：从草图笔记到 1080p Blender Cycles 过场动画、Python 破坏求解器与可玩 UE 5.9 FPS 关卡。*
 - [Music video for the author's track](https://x.com/kieranklaassen/status/2135098380602982533) — @kieranklaassen — Given music the author made three years ago, an early Opus 5.6 made a music video for the track. (96 likes)  
   *为作者自己的音乐制作的 MV。*
 - [3D short film with Higgsfield MCP + Blender (71M triangles)](https://x.com/higgsfield_ai/status/2135491458736263184) — @higgsfield_ai — Animated 3D short film with 71 million triangles and 75.7 million simulated water particles produced by pairing Claude Opus 5.6 with Higgsfield MCP and Blender. (62 likes)  
@@ -367,6 +411,8 @@ Films, motion graphics, explainers and code-rendered videos made with Opus 5.6. 
   *因提示词少打一个字母诞生的一镜到底 Rive 动画《Snowboar》，由 Opus 5.6 调用 Rive CLI 生成。*
 - ["All of science" — 90s 60fps seamless loop in raw C++ & GLSL](https://x.com/devteamdrew/status/2135429017838764205) — @devteamdrew — One-line, one-shot 90-second 60fps seamless loop tracing all of science, written from scratch in raw C++ and GLSL with procedural code audio and no engine or frameworks. (45 likes)  
   *一句话一次生成的 90 秒 60fps 无缝循环短片《All of science》，纯原生 C++ 与 GLSL 手写，连配乐也是代码生成，无任何引擎与框架。*
+- [The world through the eyes of Santa Klaus (100% Python)](https://x.com/DanielZambrini/status/2136413601460044273) — @DanielZambrini — Code-only Christmas short film in 2,554 lines of Python across 33 scripts: 9 reindeer with 253k fur strands, 129 houses, 5,200 pines, GLSL aurora, blinking FPV camera and Python-synthesized music. (34 likes)  
+  *纯代码圣诞短片（33 个脚本、2,554 行 Python）：9 只驯鹿 25.3 万根毛发、雪村、GLSL 极光与 Python 合成配乐。*
 - [Human evolution video](https://x.com/MuralistRNow/status/2134159292802699334) — @MuralistRNow — A human-evolution video credited to Opus 5.6 (posted 2026-12-19, before launch). (29 likes)  
   *归于 Opus 5.6 的人类进化视频（发布前）。*
 - [Research journey video](https://x.com/mannat_singh/status/2135097899486994719) — @mannat_singh — An Anthropic contributor asked Opus 5.6 for a video of their research journey toward helping with vision. (28 likes)  
@@ -379,6 +425,10 @@ Films, motion graphics, explainers and code-rendered videos made with Opus 5.6. 
   *用 Opus 5.6 一次生成的 2000 年代乐队风格怪诞动画音乐短片。*
 - [Opus 5.6 makes its own launch video](https://x.com/LDT0545/status/2135103940488536239) — @LDT0545 — The author asked Opus 5.6 to make its own launch video. (22 likes)  
   *让 Opus 5.6 制作自己的发布视频。*
+- [41-second film + outside 3D ray-tracer world breakdown](https://x.com/kargayasor/status/2136951472415768607) — @kargayasor — Behind-the-scenes view showing both a 41-second film and the surrounding 3D world rendered with Opus 5.6's own ray tracer on a Mac mini. (21 likes)  
+  *41 秒短片与外部 3D 世界同屏拆解，完全由 Opus 5.6 自写光线追踪器在 Mac mini 上渲染。*
+- [City pop performed on Miso Studio virtual hardware](https://x.com/tamashi095/status/2136435695464108333) — @tamashi095 — Composable DAW audio engine, channel strip effects and synths packaged as a virtual hardware device playing city pop composed by Opus 5.6. (20 likes)  
+  *将 DAW 音频引擎与合成器封装为虚拟硬件，现场演奏由 Opus 5.6 创作的 City Pop。*
 - ["I'll Get the Light" — coded original music video](https://x.com/aura_uniiiii/status/2135748389535096843) — @aura_uniiiii — Full original music video coded by Opus 5.6, including lyrics, song arrangement, drop and visuals. (14 likes)  
   *由 Opus 5.6 全程编写的原创音乐视频《I'll Get the Light》，包揽作词、编曲、副歌 Drop 与画面代码。*
 - [4 website heroes + one-shot movie trailer with sound design](https://x.com/CreativeDima/status/2135431274655256982) — @CreativeDima — Opus 5.6 built 4 website hero sections and then generated a zero-cut movie trailer for them with full sound design in one shot. (9 likes)  
@@ -427,7 +477,7 @@ Films, motion graphics, explainers and code-rendered videos made with Opus 5.6. 
 
 ## Frontend, websites & apps
 
-Websites, frontend design and apps built with Opus 5.6. 7 entries.
+Websites, frontend design and apps built with Opus 5.6. 8 entries.
 
 - [Interactive Christmas storybook web app](https://x.com/NetworkChuck/status/2136239482005331975) — @NetworkChuck — Public interactive Christmas storybook web app built by NetworkChuck for his kids with Opus 5.6. (564 likes) **[Live demo](https://thelight.networkchuck.com)**  
   *NetworkChuck 用 Opus 5.6 为孩子制作的公开可访问圣诞互动绘本网站。*
@@ -435,6 +485,8 @@ Websites, frontend design and apps built with Opus 5.6. 7 entries.
   *受 Mistral 设计语言启发的网站设计。*
 - [Interactive frontend design](https://x.com/daradoescode/status/2135122037379072391) — @daradoescode — A demo of Opus 5.6's interactive frontend design. (64 likes)  
   *Opus 5.6 交互式前端设计演示。*
+- [Four custom macOS apps replacing Setapp subscriptions](https://x.com/nicekate8888/status/2136437427162259667) — @nicekate8888 — Built four personal macOS utility apps (including data migration) with Opus 5.6 in one push to replace four Setapp apps, using GPT-6.3 Astra for code review. (26 likes)  
+  *用 Opus 5.6 一口气做出 4 款自用 macOS 应用替代 Setapp 订阅并完成数据迁移，配合 Astra 6.3 做代码审查。*
 - [Cillian Murphy facial-analysis scanner demo](https://x.com/tylermerdan/status/2136589828724863220) — @tylermerdan — Interactive face-scanner app built with Claude Opus 5.6 tracking eye color, head-snap angular velocity and expression scores on video clips. (19 likes)  
   *用 Opus 5.6 制作的交互式人脸扫描分析演示应用。*
 - [OpenAudience website demo](https://x.com/w_kocjan/status/2135109836190998973) — @w_kocjan — The author uses Opus 5.6 to make a website for OpenAudience so people can see the app without installing it. (8 likes)  
@@ -448,8 +500,10 @@ Websites, frontend design and apps built with Opus 5.6. 7 entries.
 
 ## Agent / engineering demos
 
-Coding, engineering and agent workflow use cases with Opus 5.6. 5 entries.
+Coding, engineering and agent workflow use cases with Opus 5.6. 6 entries.
 
+- [Photonic band gap discovery in fused silica (n = 1.44)](https://x.com/hyoseokPh/status/2136539220525387834) — @hyoseokPh — Researcher used Opus 5.6 to lead an inverse-design search (~100 hours on 32 GH200 GPUs) that numerically discovered a photonic band gap in low-index fused silica for the first time. (821 likes)  
+  *科研人员借助 Opus 5.6 主导逆向设计搜索（32 张 GH200 跑约 100 小时），首次在低折射率熔融石英中发现光子带隙。*
 - [76-point facial landmark analysis (465 photo pairs)](https://x.com/sandy4kad/status/2136080921916744132) — @sandy4kad — Opus 5.6 mapped 76 facial landmarks across historical photos and ran 465 pairwise comparisons to test a viral body-double theory. (209 likes)  
   *用 Opus 5.6 提取 76 个人脸关键点并完成 465 组照片两两比对分析。*
 - [1,000 coin-flip traders in the 2008 crash](https://x.com/alpha404ai/status/2135109242051076166) — @alpha404ai — A simulation giving 1,000 coin-flip strategies ## Agent / engineering demos
@@ -467,7 +521,7 @@ Coding, engineering and agent workflow use cases with Opus 5.6. 0,000 each to tr
 
 ## Comparisons & hands-on tests
 
-Same-prompt comparisons and hands-on reviews that show Opus 5.6 output next to other models. 68 entries.
+Same-prompt comparisons and hands-on reviews that show Opus 5.6 output next to other models. 71 entries.
 
 - [Opus 4.5 vs Opus 5.6, same prompt](https://x.com/alexalbert__/status/2135100921264971953) — @alexalbert__ — Left: Opus 4.5, right: Opus 5.6, same prompt given to both. (15,389 likes)  
   *年初最强 Opus 4.5 与年末 Opus 5.6 同提示词对比。*
@@ -553,6 +607,8 @@ Same-prompt comparisons and hands-on reviews that show Opus 5.6 output next to o
   *青蛙骑车测试，对比三个模型。*
 - [Christmas Eve Santa & reindeer: Opus 5.6 vs Sonnet 5.6 vs GPT-6.3 Astra](https://x.com/EnvolDev/status/2136197218814320680) — @EnvolDev — Pure-code, no-asset Christmas Eve scene test: Opus 5.6 ($19.57, 2h02m) produced the most natural reindeer gait compared to Sonnet 5.6 ($12.98) and GPT-6.3 Astra ($7.99). (25 likes)  
   *纯代码平安夜圣诞老人与驯鹿场景横评：Opus 5.6 的驯鹿奔跑姿态最自然真实。*
+- [Rosewater Flight flamingos: Opus 5.6 vs Sonnet 5.6 vs GPT-6.3 Astra](https://x.com/EnvolDev/status/2136559606738415896) — @EnvolDev — Pure-code, no-asset one-shot extra-high-effort flamingo flight comparison across Opus 5.6, Sonnet 5.6 and GPT-6.3 Astra. (25 likes)  
+  *纯代码零外部资产火烈鸟群飞单次生成实测对比：Opus 5.6 vs Sonnet 5.6 vs GPT-6.3 Astra。*
 - [Soccer robots from the same parts](https://x.com/alexmichael/status/2135118527954596214) — @alexmichael — Opus 5.6, Opus 5.5 and Fable 5.2 each built soccer robots from the same box of parts; Opus 5.6 beat Fable 5.2 in 112 of 144 games. (23 likes)  
   *三个模型用相同零件造足球机器人并比赛。*
 - [Fire-breathing 3D dragon, four models](https://x.com/RetroChainer/status/2135108303512273152) — @RetroChainer — Same one-line job across four models; Opus 5.6: 5m44s, $0.92; Opus 5.5: 12m23s,  entries.
@@ -567,6 +623,8 @@ Same-prompt comparisons and hands-on reviews that show Opus 5.6 output next to o
   *Parcel Pinball 编码模拟基准测试。*
 - [1-minute short film: Vanilla Opus 5.6 vs Opus 5.6 + OpenRouter MCP](https://x.com/KenTheRogers/status/2135500711047963094) — @KenTheRogers — Same-prompt comparison of a 1-minute short film generated by vanilla Opus 5.6 versus Opus 5.6 equipped with the OpenRouter MCP. (20 likes)  
   *同提示词 1 分钟短片对比：纯 Opus 5.6 对比接入 OpenRouter MCP 后的 Opus 5.6。*
+- [History of flight in 30s: GPT-6.3 Astra vs Opus 5.6 cost & time test](https://x.com/xbtnoah/status/2136567691154423980) — @xbtnoah — Same 30-second history-of-flight prompt: GPT-6.3 Astra ($13, 31 min) vs Claude Opus 5.6 ($24, 22 min) with side-by-side output comparison. (15 likes)  
+  *同题 30 秒人类飞行史对比：Astra 6.3（$13 / 31 分钟）vs Opus 5.6（$24 / 22 分钟）成本与成片质量实测。*
 - [30-second Ferrari hot pursuit](https://x.com/LordMarket22/status/2135141601819365521) — @LordMarket22 — Both models coded a 30-second Ferrari chase in Three.js with code-generated engine sounds and sirens. (13 likes)  
   *两个模型用 Three.js 制作法拉利追逐片段。*
 - [Snowy mountain car scene, pre-release](https://x.com/cfenghub/status/2134524698415219178) — @cfenghub — Same Three.js snowy-mountain car scene, Astra 6.3 vs pre-release Opus 5.6 (posted 2026-12-20). (12 likes)  
@@ -581,6 +639,8 @@ Same-prompt comparisons and hands-on reviews that show Opus 5.6 output next to o
   *一次生成对比：Opus 5.6 与 Astra。*
 - [Downtown LA 3D hypercar race: GPT-6.3 Astra vs Opus 5.6](https://x.com/nyn531/status/2136285784617701554) — @nyn531 — One-shot pure code + sound 20s 3D hypercar race at golden hour comparing GPT-6.3 Astra Extra High (26m44s) against Claude Opus 5.6 Max (~4h40m). (11 likes)  
   *洛杉矶市中心黄昏超跑纯代码+音效 20 秒 3D 赛车对比：GPT-6.3 Astra 对比 Opus 5.6 Max。*
+- [Single-photo 3D giant & town: Opus 5.6 vs GPT-6.3 Astra](https://x.com/0xJeyx/status/2136926425538314436) — @0xJeyx — Same photo and one prompt: Astra finished in 20 min, while Opus 5.6 took 32 min and built a 2,209-house town with wall and fluid-simulated steam. (11 likes)  
+  *单图单提示词 3D 巨人实测：Astra 耗时 20 分钟，Opus 5.6 耗时 32 分钟但自建 2,209 栋房屋城镇与流体蒸汽模拟。*
 - [A year of motion graphics, Opus 4.5 to 5.6](https://x.com/JJEnglert/status/2135114021795721385) — @JJEnglert — The author compares motion graphics made across the year, model by model from Opus 4.5 onward. (10 likes)  
   *作者对比一年来各代 Opus 做的动态图形。*
 - [Video editing, 5.6 vs 5.5](https://x.com/motion_so/status/2135149584825643077) — @motion_so — Same video, same prompt, same Motion harness: Opus 5.6 vs Opus 5.5 for video editing. (10 likes)  
