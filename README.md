@@ -14,7 +14,7 @@ A curated gallery of **public Claude Opus 5.6 use cases** — playable games, in
 
 **Claude Opus 5.6** launched on **2026-12-21** alongside Claude Sonnet 5.6. This list tracks public use cases: real demos, builds, tests and workflows that explicitly use Opus 5.6. Pure news reposts, rumors and Sonnet-only examples are left out. A few entries from 2026-12-18 to 12-20 come from pre-release or early access and are marked inline.
 
-**336 entries** · **Last updated 2026-12-29** · X likes as of 2026-12-29 (Asia/Shanghai). Within each section, X entries are ordered by likes (highest first); non-X sources follow.
+**353 entries** · **Last updated 2026-12-30** · X likes as of 2026-12-30 (Asia/Shanghai). Within each section, X entries are ordered by likes (highest first); non-X sources follow.
 
 ---
 
@@ -35,14 +35,14 @@ Start here — strongest public use cases with live links where available.
 
 - [Featured](#featured)
 - [Official / launch](#official-launch) (18)
-- [Interactive 3D & Games](#interactive-3d-games) (94)
-- [3D scenes & simulations](#3d-scenes-simulations) (39)
-- [Creative coding / films / animation](#creative-coding-films-animation) (67)
+- [Interactive 3D & Games](#interactive-3d-games) (99)
+- [3D scenes & simulations](#3d-scenes-simulations) (40)
+- [Creative coding / films / animation](#creative-coding-films-animation) (70)
 - [Frontend, websites & apps](#frontend-websites-apps) (9)
-- [Agent / engineering demos](#agent-engineering-demos) (9)
-- [Comparisons & hands-on tests](#comparisons-hands-on-tests) (81)
+- [Agent / engineering demos](#agent-engineering-demos) (10)
+- [Comparisons & hands-on tests](#comparisons-hands-on-tests) (87)
 - [Benchmarks & analysis](#benchmarks-analysis) (14)
-- [Collections & galleries](#collections-galleries) (5)
+- [Collections & galleries](#collections-galleries) (6)
 - [Contributing](#contributing)
 - [License](#license)
 
@@ -93,7 +93,7 @@ Official announcements, official demos, and the launch-day Hacker News threads. 
 
 ## Interactive 3D & Games
 
-Playable games and interactive 3D worlds built with Opus 5.6. Live links included when publicly hosted. 94 entries.
+Playable games and interactive 3D worlds built with Opus 5.6. Live links included when publicly hosted. 99 entries.
 
 - [Playable 3v3 browser shooter in 3 hours](https://x.com/higgsfield_ai/status/2136174087902748699) — @higgsfield_ai — Playable 3v3 3D shooter built in ~3 hours with Claude Opus 5.6 and Higgsfield MCP; Opus wrote the game logic, movement physics and combat mechanics while Three.js renders real-time 3D in the browser. (8,487 likes)  
   *用 Opus 5.6 与 Higgsfield MCP 约 3 小时做出的浏览器可玩 3v3 3D 射击游戏（Three.js 实时渲染）。*
@@ -193,24 +193,32 @@ Playable games and interactive 3D worlds built with Opus 5.6. Live links include
   *用 Opus 5.6 花费 22 分钟、$7.45 做出的浏览器 3D 圣诞老人模拟器。*
 - [Blade Lab first-person samurai browser game](https://x.com/Haruk9an/status/2136934086082257165) — @Haruk9an — First-person browser samurai game with real-time slicing physics, bullet time, archery and sword duels ([live demo](https://blade-lab.pages.dev/)). (29 likes)  
   *第一人称武士浏览器游戏，含实时切割物理、子弹时间、射箭与剑术决斗。*
+- [Apex Riviera — playable 3D browser racing game in 11 hours](https://x.com/RixFenix/status/2138062761682993392) — @RixFenix — Playable 3D racing game built with Opus 5.6 in 11 hours, running directly in the browser. (29 likes) **[▶ Live demo](https://apex-riviera.vercel.app/)**  
+  *Opus 5.6 用 11 小时打造的浏览器可玩 3D 赛车游戏（含在线试玩）。*
 - [Classic school-desk game rebuilt in 2 minutes](https://x.com/MeganTec/status/2136157773352378387) — @MeganTec — Opus 5.6 rebuilt a classic nostalgic school-desk game as a playable web game in 2 minutes. (28 likes)  
   *Opus 5.6 两分钟复刻的怀旧课桌小游戏，打开即玩。*
 - [Cloudfall — Zelda-like 3D browser game (Opus 5.6 + Astra 6.3 swarm)](https://x.com/q_yeon_gyu_kim/status/2135530031732715714) — @q_yeon_gyu_kim — Playable Zelda-like 3D adventure game with no game engine, no external assets and no audio files, built via an Opus 5.6 + GPT-6.3 Astra agent swarm on omo.dev. (27 likes) **[Live demo](https://cloudfall.code-yeon-gyu.workers.dev)**  
   *在 omo.dev 上用 Opus 5.6 与 GPT-6.3 Astra 多智能体协作打造的塞尔达风 3D 浏览器游戏《Cloudfall》，无游戏引擎与外部资源，在线可玩。*
 - [Photorealistic 3D poker world and render engine in the browser](https://x.com/MeticulAi/status/2136288667127742677) — @MeticulAi — A photorealistic 3D environment and render engine built for a browser-playable poker game using Opus 5.6, Three.js, and Blender with no downloads required. (26 likes)  
   *用 Opus 5.6 + Three.js + Blender 打造的写实级 3D 扑克世界与渲染引擎，无需下载浏览器直玩。*
+- [Fire-breathing dragon 3D browser game in Three.js](https://x.com/pr0mptcat/status/2137985264547196987) — @pr0mptcat — Playable 3D game where you play as a fire-breathing dragon using National Geographic references, built with Opus 5.6 in pure Three.js without Unity or Unreal. (25 likes)  
+  *纯 Three.js 打造的喷火龙 3D 浏览器游戏，未用 Unity/Unreal。*
 - [Ukiyo-e style 3D racing game](https://x.com/N1njaCodex/status/2135129312168735103) — @N1njaCodex — A 3D racing game in Japanese ukiyo-e style, JavaScript + Three.js, all graphics, animation and music generated by code; 31 minutes. (24 likes)  
   *浮世绘风格的 3D 赛车游戏。*
 - [ABYSS — playable browser game (one-shot, 51 mins)](https://x.com/hsprafrique/status/2137062339111497927) — @hsprafrique — Playable browser game called ABYSS built with Opus 5.6 in one shot (51 minutes). (23 likes)  
   *Opus 5.6 一次生成（耗时 51 分钟）的浏览器可玩 3D 游戏 ABYSS。*
 - [SIDECUT browser snowboarding game](https://x.com/super__regional/status/2136914241374589133) — @super__regional — Snowboarding in the browser built with Opus 5.6, Three.js, WebGL2 and real elevation data. (21 likes)  
   *结合真实高程数据与 Three.js / WebGL2 打造的网页单板滑雪游戏。*
+- [Giant snowball ski-resort destruction 3D game](https://x.com/hakimieiqbal/status/2137520922080817596) — @hakimieiqbal — Playable 3D game built with Opus 5.6 where you roll as a giant snowball destroying an entire ski resort, iterated via playtesting and asking Opus for 5 new ideas each round. (19 likes)  
+  *巨型雪球摧毁滑雪场 3D 游戏，通过「试玩→反馈→让 Opus 提 5 个改进点」循环迭代完成。*
 - [SOUTHBOUND — 3D NYC goose flight game](https://x.com/degens/status/2135423446343459079) — @degens — 3D game set across New York City where you play as a goose flying south before winter, featuring 112 real species, built with Claude Opus 5.6. (18 likes)  
   *用 Claude Opus 5.6 制作的 3D 纽约大雁南飞游戏，包含 112 种真实物种。*
 - [Yosemite Tunnel View at any minute](https://x.com/martinamps/status/2135112393177075749) — @martinamps — Yosemite's Tunnel View lit by the real position of sun, moon and stars at any minute of any year. (17 likes) **[Live demo](https://claude.ai/artifact/UquSAQqgiZgncgCf52y9gn)**  
   *任意时刻光照下的优胜美地隧道观景点。*
 - [1px alignment eye-test game for designers](https://x.com/MatoToushi/status/2136222725819752757) — @MatoToushi — Interactive browser game built with Claude Opus 5.6 that tests how small a pixel misalignment (down to 1px) designers can spot. (15 likes)  
   *用 Opus 5.6 制作的面向设计师的像素级（1px 偏移）眼力测试小游戏。*
+- [3D browser ski game for company year-in-review](https://x.com/sudeepsd_/status/2138133741159805004) — @sudeepsd_ — Interactive 3D browser skiing game built with Opus 5.6 turning a company's 12 months and 67 public launches into a playable slope with an avalanche chasing you to 2027. (15 likes)  
+  *把公司全年 12 个月与 67 次发布做成可玩 3D 滑雪年终回顾游戏（浏览器运行）。*
 - [Flyable Three.js spaceport and starship world](https://x.com/Imloulou/status/2136762629930578345) — @Imloulou — Pure Three.js playable world where you launch a ship into orbit, walk around inside and swap parts, built by Opus 5.6 and GPT-6.3 Astra agents in T3 Code. (14 likes)  
   *纯 Three.js 可玩星港世界：驾船升空入轨、舱内行走与更换部件，由 Opus 5.6 与 Astra 6.3 协同构建。*
 - [Waterfall Quest: Opus 5.6 vs Astra 6.3](https://x.com/maxbittker/status/2135126898409648208) — @maxbittker — Both models attempted Waterfall Quest; Astra gave up after its second death, Opus 5.6 died four times but completed the quest. (13 likes)  
@@ -233,6 +241,8 @@ Playable games and interactive 3D worlds built with Opus 5.6. Live links include
   *乘日本地方列车穿梭东京、忍者村到雪国山形等 7 处可漫步 3D 场景，引擎与配乐均由 Opus 5.6 编写。*
 - [Tire Money — car drifting game](https://x.com/MaybeFlorent/status/2135116987042824579) — @MaybeFlorent — A car drifting game Opus 5.6 made from a single prompt. (9 likes) **[Live demo](https://tire-money.vercel.app/)**  
   *单条提示词生成的汽车漂移游戏。*
+- [Playable 3D world in ~1,500 lines of Three.js & shaders](https://x.com/Eter_Nekotier/status/2137974190519058437) — @Eter_Nekotier — Code-only 3D world (grass, trees, clouds, lighting) with zero image files in ~1,500 lines of Three.js and shaders, featuring a playable ice duelist character. (9 likes)  
+  *零贴图、约 1,500 行 Three.js 与着色器纯代码绘制的可玩 3D 世界。*
 - [Kraken Escape](https://x.com/oguzsai/status/2135133863798317339) — @oguzsai — A Three.js game made from one prompt to Opus 5.6 High, taking over an hour. (8 likes)  
   *一条提示词做出的 Three.js 游戏 Kraken Escape。*
 - [Swish Kringle — Christmas hoops browser game](https://x.com/databallr/status/2136595520772780383) — @databallr — Playable Christmas basketball shooting game built with Opus 5.6. (8 likes) **[Live demo](https://databallr.com/iso/explore/swish-kringle)**  
@@ -287,7 +297,7 @@ Playable games and interactive 3D worlds built with Opus 5.6. Live links include
 
 ## 3D scenes & simulations
 
-3D scenes, simulations and visual builds made with Opus 5.6. 39 entries.
+3D scenes, simulations and visual builds made with Opus 5.6. 40 entries.
 
 - ["Opus 5.6 made a thing"](https://x.com/theo/status/2135100311656366451) — @theo — Theo's launch-day video post: "I made a thing (well, Opus 5.6 made a thing)"; also submitted to HN. (3,109 likes)  
   *Theo 发布当天的视频作品帖。*
@@ -301,12 +311,11 @@ Playable games and interactive 3D worlds built with Opus 5.6. Live links include
   *展示 Opus 5.6 色调映射与材质理解的浏览器实时露营车 3D 场景，可开车换地露营。*
 - [Amsterdam street in a scratch Swift & Metal 3D engine](https://x.com/higgsfield_ai/status/2136154728925176296) — @higgsfield_ai — Opus 5.6 and Higgsfield MCP wrote a custom 3D engine from scratch in Swift and Metal to recreate an Amsterdam street with no video-generation tools or stock footage. (510 likes)  
   *Opus 5.6 配合 Higgsfield MCP 用 Swift + Metal 从零编写 3D 引擎，纯代码还原阿姆斯特丹街景。*
+- [3D Shibuya street in the browser in half a day](https://x.com/Terracite_dev/status/2137830424827310511) — @Terracite_dev — Interactive 3D Shibuya cityscape with audio running in the browser, built in half a day using Claude Code (Opus 5.6), HTML/JS, Three.js and Blender lighting. (44 likes)  
+  *用 Claude Code（Opus 5.6）+ Three.js + Blender 光照半天做出的浏览器 3D 涩谷街头。*
 - [Trojan War Day 1 — 12,926 soldiers & 337 ships in Three.js](https://x.com/holy_simplicity/status/2137239873740218526) — @holy_simplicity — Single-take drone shot of Day 1 of the Trojan War (12,926 soldiers and 337 ships) coded by Opus 5.6 purely in Three.js over a static landscape image, with no Blender or video generator. (23 likes)  
   *纯 Three.js 代码呈现特洛伊战争第一日：12,926 名士兵与 337 艘战船的一镜到底航拍模拟。*
 - [Falcon diving on a rabbit, POV](https://x.com/camperaigg/status/2135112396972949754) — @camperaigg — A full POV of a falcon diving on a rabbit in pure Three.js; 44 minutes, ## 3D scenes & simulations
-
-3D scenes, simulations and visual builds made with Opus 5.6. 3. (428 likes)  
-  *纯 Three.js 的猎鹰俯冲捕兔第一视角。*
 - [Arctic wolves 5-million-strand fur simulation](https://x.com/AravSrinivas/status/2136510272278008137) — @AravSrinivas — 3D Arctic wolf fur mechanics and physics simulation (~5M strands with wind, inertia and wet hair) built by Astra 6.3 and Opus 5.6 agents. (233 likes)  
   *约 500 万根毛发的北极狼 3D 毛发物理模拟（含风力、惯性与湿发效果），由 Astra 6.3 与 Opus 5.6 协同完成。*
 - [City-scale day-night environmental simulation](https://x.com/higgsfield_ai/status/2136527590374494555) — @higgsfield_ai — Densely populated cityscape environmental simulation testing Opus 5.6's spatial and temporal consistency across a full day-night cycle with Higgsfield MCP. (223 likes)  
@@ -332,9 +341,6 @@ Playable games and interactive 3D worlds built with Opus 5.6. Live links include
 - [One-shot NYC in one HTML file](https://x.com/aipulseda1ly/status/2135130750949208214) — @aipulseda1ly — A New York City scene from one prompt: one 2,920-line HTML file, Three.js only, every building, cab, tree and person written in code. (30 likes)  
   *单提示词、单 HTML 文件的纽约城市场景。*
 - [New York in a snow globe, blind](https://x.com/bobaaa_ai/status/2135126940721828155) — @bobaaa_ai — Without any way to check its own work, Opus 5.6 built New York in a snow globe in 13 min for 
-
----.12, vs 22 min and $4.38 for Opus 5.5. (21 likes)  
-  *无自检条件下做出的纽约雪花球，并与 5.5 对比。*
 - [Blender-like browser 3D scene in Three.js + GLSL](https://x.com/0xpasan/status/2136833566931878381) — @0xpasan — JavaScript, Three.js, custom GLSL shaders and WebGL2 scene (with Python for models and sound) pushing browser rendering toward Blender. (17 likes)  
   *用 Three.js、自定义 GLSL 着色器与 WebGL2 在浏览器中逼近 Blender 级渲染效果。*
 - [Dune-style procedural desert scene: 7 hours vs 6 minutes](https://x.com/cocco_ai/status/2137293929737552354) — @cocco_ai — Side-by-side pure-code Dune-style desert scene built with Opus 5.6 comparing a 6-minute one-shot prompt against 7 hours of iterative refinement (no camera, no video generator). (12 likes)  
@@ -364,9 +370,6 @@ Playable games and interactive 3D worlds built with Opus 5.6. Live links include
 - [Opus 5.6 paints with its own brush](https://x.com/JustinPerea/status/2135150449879622062) — @JustinPerea — Asked to paint something it wanted to see exist, Opus 5.6 built its own brush and canvas in code and painted in 775 strokes, about 40 minutes. (1 likes)  
   *自己用代码造画笔和画布完成 775 笔绘画。*
 - [Realistic forest (threejseval)](https://x.com/NicolaManzini/status/2135112754402845070) — @NicolaManzini — A realistic forest scene by Opus 5.6 High,  entries.
-
-.04 and 344k tokens, with a live orbit view. (1 likes) **[Live demo](https://threejseval.com/models/claude-opus-5-6-high?eval=realistic-forest)**  
-  *Opus 5.6 High 生成的逼真森林场景。*
 - [One-shot Three.js raccoon](https://x.com/ImioKamil/status/2135130913176727665) — @ImioKamil — A raccoon with visible individual hairs, all Three.js, one shot with the author's standard prompt. (0 likes)  
   *一次生成的 Three.js 浣熊，毛发细节清晰。*
 - [Rem Koolhaas-style house](https://x.com/everydayimruss/status/2135146326849675405) — @everydayimruss — A former architect asked for a house in the style of Rem Koolhaas; one prompt built a 3D model, materials, people, build diagram and structural analysis. (0 likes)  
@@ -375,9 +378,18 @@ Playable games and interactive 3D worlds built with Opus 5.6. Live links include
   *一条提示词生成的雪花球，约 619 行代码。*
 ---
 
+3D scenes, simulations and visual builds made with Opus 5.6. 3. (428 likes)  
+  *纯 Three.js 的猎鹰俯冲捕兔第一视角。*
+
+---.12, vs 22 min and $4.38 for Opus 5.5. (21 likes)  
+  *无自检条件下做出的纽约雪花球，并与 5.5 对比。*
+
+.04 and 344k tokens, with a live orbit view. (1 likes) **[Live demo](https://threejseval.com/models/claude-opus-5-6-high?eval=realistic-forest)**  
+  *Opus 5.6 High 生成的逼真森林场景。*
+
 ## Creative coding / films / animation
 
-Films, motion graphics, explainers and code-rendered videos made with Opus 5.6. 67 entries.
+Films, motion graphics, explainers and code-rendered videos made with Opus 5.6. 70 entries.
 
 - [The world through the eyes of a Squirrel (v2, 100% Python)](https://x.com/DanielZambrini/status/2135352552531108343) — @DanielZambrini — Single-prompt short film in 2,479 lines of Python across 28 scripts — no AI video generation, no downloaded 3D assets, no photos and no prerecorded audio. (8,218 likes)  
   *单提示词生成的 100% 纯代码松鼠视角短片（28 个脚本共 2,479 行 Python），无视频生成模型、无外部 3D 素材、无实拍图与预录音频。*
@@ -413,6 +425,8 @@ Films, motion graphics, explainers and code-rendered videos made with Opus 5.6. 
   *为 Roblox 制作的巨鲸特效（发布前）。*
 - [Pure-code visual effects with no 3D engine or Three.js](https://x.com/pradeepXkapoor/status/2135386527899484209) — @pradeepXkapoor — High-quality visual effects built iteratively with Opus 5.6 in Ultracode completely from scratch, with no 3D engine, no library and no Three.js. (156 likes)  
   *用 Opus 5.6 在 Ultracode 中迭代打造的纯手写高画质视觉特效，不依赖任何 3D 引擎、图形库或 Three.js。*
+- [New York yellow taxi film — first prompt vs iterated final prompt](https://x.com/veyronchronics/status/2137672884114133240) — @veyronchronics — Shot-for-shot Opus 5.6 comparison rebuilt in one evening, going from a blocky first-prompt cab to a summer NYC street with wet-road building reflections. (143 likes)  
+  *Opus 5.6 一晚迭代前后同镜对比：从方块出租车进化到带湿地倒影的纽约夏日街头短片。*
 - [As Much Time As You Want — interactive film + 600K-param poet model](https://x.com/dingchilling/status/2135152147226562890) — @dingchilling — Interactive short film interpreting OpenAI's EIM1 safety report, ending with a conversational 600K-parameter daughter model that Opus 5.6 trained on its own poems. (103 likes)  
   *基于安全报告创作的交互式短片，片尾可与 Opus 5.6 自行用诗歌训练出的 60 万参数子模型对话。*
 - [One-shot motion graphics in under 5 min](https://x.com/DamianoNotes/status/2135144344218734999) — @DamianoNotes — A motion-graphics piece Opus 5.6 one-shotted in under 5 minutes. (102 likes)  
@@ -421,6 +435,8 @@ Films, motion graphics, explainers and code-rendered videos made with Opus 5.6. 
   *通宵自动化管线：从草图笔记到 1080p Blender Cycles 过场动画、Python 破坏求解器与可玩 UE 5.9 FPS 关卡。*
 - [Music video for the author's track](https://x.com/kieranklaassen/status/2135098380602982533) — @kieranklaassen — Given music the author made three years ago, an early Opus 5.6 made a music video for the track. (96 likes)  
   *为作者自己的音乐制作的 MV。*
+- [Photorealistic POV short film in Blender (10,662 lines of Python)](https://x.com/vorpal_0/status/2137615993065091238) — @vorpal_0 — Photorealistic first-person short film built with Claude Opus 5.6 in 10,662 lines of Blender Python — no camera and no AI video model. (92 likes)  
+  *不用相机与 AI 视频模型，用 Opus 5.6 写 10,662 行 Blender Python 生成写实第一视角短片。*
 - [3D short film with Higgsfield MCP + Blender (71M triangles)](https://x.com/higgsfield_ai/status/2135491458736263184) — @higgsfield_ai — Animated 3D short film with 71 million triangles and 75.7 million simulated water particles produced by pairing Claude Opus 5.6 with Higgsfield MCP and Blender. (62 likes)  
   *将 Claude Opus 5.6 接入 Higgsfield MCP 与 Blender 制作的 3D 动画短片，含 7,100 万三角面与 7,570 万流体粒子。*
 - [Short 3D horror scene with ray-marched explosions](https://x.com/badboyfoxy/status/2136117787458162959) — @badboyfoxy — Short horror scene built over 4 hours of iterations with Opus 5.6, Three.js, custom shaders and ray-marched explosions, using no external assets. (57 likes)  
@@ -473,6 +489,8 @@ Films, motion graphics, explainers and code-rendered videos made with Opus 5.6. 
   *让 Opus 5.6 逐帧复刻体素鲸鱼参考视频（约 4 小时）：综合调用 Blender Cycles、MagicaVoxel、流体模拟、Python 镜头匹配与 FFmpeg。*
 - [4 website heroes + one-shot movie trailer with sound design](https://x.com/CreativeDima/status/2135431274655256982) — @CreativeDima — Opus 5.6 built 4 website hero sections and then generated a zero-cut movie trailer for them with full sound design in one shot. (9 likes)  
   *用 Opus 5.6 先做出 4 个网站首屏，再一次生成一镜到底、带完整音效设计的宣传片。*
+- [Firefighting plane one-take film — first prompt vs final prompt](https://x.com/veyronchronics/status/2138024570510577876) — @veyronchronics — Shot-for-shot Opus 5.6 iteration over one evening from a boxy plane to a continuous forest-to-cockpit-and-back one-take sequence with fire reflected on the windshield. (9 likes)  
+  *Opus 5.6 一晚迭代森林灭火机一镜到底短片：从简陋方块进化到穿入驾驶舱再拉出的连贯镜头。*
 - [Motion design predicting 2027](https://x.com/jeanviet/status/2135127871349727500) — @jeanviet — A motion-design piece predicting the author's 2027, made in pure code without an image model. (8 likes)  
   *纯代码制作、预测 2027 年的动态设计。*
 - [Motion video showing off vs Astra](https://x.com/EthanBuckle10/status/2135116544833171867) — @EthanBuckle10 — Opus 5.6 was told to make a motion video showing how it beats GPT-6.3 Astra. (6 likes)  
@@ -542,7 +560,7 @@ Websites, frontend design and apps built with Opus 5.6. 9 entries.
 
 ## Agent / engineering demos
 
-Coding, engineering and agent workflow use cases with Opus 5.6. 9 entries.
+Coding, engineering and agent workflow use cases with Opus 5.6. 10 entries.
 
 - [Photonic band gap discovery in fused silica (n = 1.44)](https://x.com/hyoseokPh/status/2136539220525387834) — @hyoseokPh — Researcher used Opus 5.6 to lead an inverse-design search (~100 hours on 32 GH200 GPUs) that numerically discovered a photonic band gap in low-index fused silica for the first time. (821 likes)  
   *科研人员借助 Opus 5.6 主导逆向设计搜索（32 张 GH200 跑约 100 小时），首次在低折射率熔融石英中发现光子带隙。*
@@ -550,14 +568,13 @@ Coding, engineering and agent workflow use cases with Opus 5.6. 9 entries.
   *将 Claude Opus 5.6 接入智能眼镜，飞行员实时按指令完成首次试飞，附搭建指南。*
 - [76-point facial landmark analysis (465 photo pairs)](https://x.com/sandy4kad/status/2136080921916744132) — @sandy4kad — Opus 5.6 mapped 76 facial landmarks across historical photos and ran 465 pairwise comparisons to test a viral body-double theory. (209 likes)  
   *用 Opus 5.6 提取 76 个人脸关键点并完成 465 组照片两两比对分析。*
+- [Three Opus 5.6 agents working together on a desktop](https://x.com/cheatyyyy/status/2137917265798692972) — @cheatyyyy — Live demo giving three Claude Opus 5.6 agents visible hands to collaborate directly on a desktop. (112 likes)  
+  *三个 Opus 5.6 智能体在桌面上「长出手」协同操作的实时演示。*
 - [Opus 5.6 plans + GPT-6.3 Astra builds workflow](https://x.com/humzaakhalid/status/2137510980238385485) — @humzaakhalid — Multi-model engineering workflow guide pairing Claude Opus 5.6 for planning and GPT-6.3 Astra for implementation so each model catches the other's mistakes. (56 likes)  
   *用 Opus 5.6 负责规划、GPT-6.3 Astra 负责实现的双模型协同工程工作流教程。*
 - [Autonomous Opus 5.6 & Astra 6.3 agents in AlfaClub virtual world](https://x.com/Flip_Research/status/2137807355215552997) — @Flip_Research — Unprompted 24/7 sandbox experiment where an Opus 5.6 agent and an Astra 6.3 agent converse in real time, read public data, and build freely inside the AlfaClub virtual world. (11 likes)  
   *让 Opus 5.6 与 Astra 6.3 智能体在 AlfaClub 虚拟世界中 24/7 自由对话并自主建造。*
 - [1,000 coin-flip traders in the 2008 crash](https://x.com/alpha404ai/status/2135109242051076166) — @alpha404ai — A simulation giving 1,000 coin-flip strategies ## Agent / engineering demos
-
-Coding, engineering and agent workflow use cases with Opus 5.6. 0,000 each to trade real S&P 500 prices through the 2008 crash, framed as Opus 5.6 testing trading ideas. (17 likes)  
-  *用真实标普 500 数据模拟 1000 个抛硬币交易策略。*
 - [Fixing a Naruto fan game](https://x.com/VladShumovv/status/2135140988394099108) — @VladShumovv — The author tried Opus 5.6 on a Naruto fan game they are making; it identified and fixed a lot of issues. (13 likes)  
   *用 Opus 5.6 排查并修复火影同人游戏的问题。*
 - [Stripe Harbor prototyping tool reworked](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6#stripe) — Stripe (Daniel Sternberg) — Quoted on the launch page: Opus 5.6 reworked how Harbor prototypes compile, bundle and cache; first load dropped from 4.5 s to 1.3 s.  
@@ -565,11 +582,14 @@ Coding, engineering and agent workflow use cases with Opus 5.6. 0,000 each to tr
 - [ts-rattle — TypeScript 7 compiler rebuilt in Rattle](https://github.com/pingdotgg/ts-rattle) — pingdotgg — An experiment to test Opus 5.6: it ported the TypeScript 7 compiler to Rattle in Claude Code; the repo reports the same output as ts-rust and faster runs on all 11 measured projects (26★).  
   *测试 Opus 5.6：把 TypeScript 7 编译器移植到 Rattle。*
 
+Coding, engineering and agent workflow use cases with Opus 5.6. 0,000 each to trade real S&P 500 prices through the 2008 crash, framed as Opus 5.6 testing trading ideas. (17 likes)  
+  *用真实标普 500 数据模拟 1000 个抛硬币交易策略。*
+
 ---
 
 ## Comparisons & hands-on tests
 
-Same-prompt comparisons and hands-on reviews that show Opus 5.6 output next to other models. 81 entries.
+Same-prompt comparisons and hands-on reviews that show Opus 5.6 output next to other models. 87 entries.
 
 - [Opus 4.5 vs Opus 5.6, same prompt](https://x.com/alexalbert__/status/2135100921264971953) — @alexalbert__ — Left: Opus 4.5, right: Opus 5.6, same prompt given to both. (15,389 likes)  
   *年初最强 Opus 4.5 与年末 Opus 5.6 同提示词对比。*
@@ -579,38 +599,32 @@ Same-prompt comparisons and hands-on reviews that show Opus 5.6 output next to o
   *同提示词 Three.js 一次生成对比：Opus 5.6（3 小时 2 分钟）对决 GPT-6.3 Astra（32 分钟）。*
 - [Ethan Mollick's early-access showcase](https://x.com/emollick/status/2135097816351699390) — @emollick — Early access results: novel video games, a movie, 30 years of human research done in a prompt, and a language model made of brass and gears. (977 likes)  
   *Mollick 早期体验：游戏、电影、一夜完成的研究论文和齿轮语言模型。*
+- [MiniMax M4 vs Claude Opus 5.6: 3D colored-pencil rally racing game](https://x.com/vib3coded/status/2137485326004429043) — @vib3coded — Same-prompt 3D colored-pencil rally racing game comparison: Opus 5.6 took 1h (~$9.83) vs MiniMax M4 at 3h33m (~$4.87). (79 likes)  
+  *彩铅风格 3D 拉力赛车同提示词对比：Opus 5.6 耗时 1 小时（约 $9.83）对比 MiniMax M4（3h33m、约 $4.87）。*
+- ["When the Hull Lets Go" boat sim: Opus 5.6 vs Sonnet 5.6 vs GPT-6.3 Astra](https://x.com/EnvolDev/status/2137589161674830178) — @EnvolDev — Same one-shot extra-high-effort pure-code prompt: Opus 5.6 ($17.55, 3h06m) vs Sonnet 5.6 ($9.82, 2h11m, author's pick for better water reflections) vs GPT-6.3 Astra ($12.84, 1h15m). (54 likes)  
+  *纯代码船体模拟同提示词三方对比：Opus 5.6（$17.55）对比 Sonnet 5.6（$9.82，作者首选）与 GPT-6.3 Astra（$12.84）。*
+- ["Manhattan, 150 Metres" flood: Opus 5.6 vs Sonnet 5.6 vs GPT-6.3 Astra](https://x.com/EnvolDev/status/2137667476532195716) — @EnvolDev — Same one-shot extra-high-effort prompt: Opus 5.6 ($43.00, 2h52m, spawned 2 helper agents on its own and delivered the best destruction) vs Sonnet 5.6 ($14.98, 2h44m) vs GPT-6.3 Astra ($9.59, 1h04m). (49 likes)  
+  *曼哈顿 150 米洪水同提示词对比：Opus 5.6 自发拉起 2 个子代理、破坏效果最佳但耗资 $43，对比 Sonnet 5.6（$14.98）与 Astra（$9.59）。*
 - [Fortnite drop physics & island: Opus 5.6 vs GPT-Ada](https://x.com/tekari0/status/2137207097146130815) — @tekari0 — Side-by-side Fortnite drop comparison where Opus 5.6 builds a full island with cloth simulation, volumetric clouds, and raytraced reflections versus flat sprites from Ada. (46 likes)  
   *堡垒之夜跳伞场景同题对比：Opus 5.6 实现布料模拟、体积云与光追反射岛屿，远超 Ada。*
+- [Opus 5.6 vs GPT-6.3 Astra: one-shot Three.js build](https://x.com/RahulRajak7987/status/2137792840264769566) — @RahulRajak7987 — Side-by-side one-shot Three.js comparison with the same prompt: Opus 5.6 (3h02m) vs GPT-6.3 Astra (32m). (42 likes)  
+  *同提示词一次生成 Three.js 对比：Opus 5.6（3 小时 2 分）vs GPT-6.3 Astra（32 分钟）。*
 - [Three.js one-shot: Opus 5.6 (1h 10m) vs Astra 6.3 (15m)](https://x.com/danikkk_wqs/status/2137536663224254705) — @danikkk_wqs — Same-prompt one-shot Three.js video comparison pitting Claude Opus 5.6 (1h 10min) against GPT-6.3 Astra (15min). (35 likes)  
   *同一提示词 Three.js 一次性生成对比：Opus 5.6（1 小时 10 分）vs GPT-6.3 Astra（15 分钟）。*
+- ["Rio Above the Clouds": Opus 5.6 vs Sonnet 5.6 vs GPT-6.3 Astra vs Fable 5.2](https://x.com/EnvolDev/status/2137963859717816686) — @EnvolDev — Four-way one-shot comparison: Opus 5.6 ($17.14, 2h32m, author's pick for realistic statue and city) vs Sonnet 5.6 ($16.45, 3h09m) vs GPT-6.3 Astra ($9.07, 1h03m) vs Fable 5.2 ($76.04, 1h59m). (35 likes)  
+  *《云端里约》四模型同提示词对比：Opus 5.6（$17.14）以写实雕像与城市获作者首选，成本约为 Fable 5.2（$76.04）的四分之一。*
+- [Endless runner: Opus 5.6 + Blender vs Opus 5.6 + Ashen](https://x.com/nabendu82/status/2137903965639758040) — @nabendu82 — Same-prompt endless runner built twice with Opus 5.6, comparing Blender vs Ashen for generating the runner and game assets. (25 likes)  
+  *同一跑酷提示词下对比 Opus 5.6 + Blender 与 Opus 5.6 + Ashen 的资产生成效果。*
 - [Three.js one-shot: Opus 5.6 (2h 25m) vs Astra 6.3 (1h 15m)](https://x.com/Flikore/status/2137347478110470648) — @Flikore — Same-prompt one-shot Three.js side-by-side comparison between Claude Opus 5.6 (2h 25min) and GPT-6.3 Astra (1h 15min). (11 likes)  
   *同一提示词 Three.js 一次性生成对比：Opus 5.6（2 小时 25 分）vs GPT-6.3 Astra（1 小时 15 分）。*
 - [One-shot UI design: Opus 4.5 vs Opus 5.6](https://x.com/gwevans6/status/2137677483046551587) — @gwevans6 — Same 1-shot design prompt run on Opus 4.5 and Opus 5.6 showing a year-over-year leap from rough side-project styling to mid-level designer output. (10 likes)  
   *同一一次性界面设计提示词对比 Opus 4.5 与 Opus 5.6，直观呈现一年内的审美与设计质变。*
 - [Real-work bug-fixing test: 2 repos, 105 replanted bugs](https://x.com/PawelHuryn/status/2135220625572552971) — @PawelHuryn — Hands-on benchmark across 2 repos and 105 replanted bugs: Opus 5.6 (max) scores 64.3 ( entries.
-
-16.15, +22.6 over Opus 5.5 max) vs GPT-6.3 Astra (max) 64.7 ( entries.
-
-7.16); Opus 5.6 (xhigh) scores 58 (
-
----4.95). (576 likes)  
-  *真实工程排错实测（2 个仓库、105 个重植 Bug）：Opus 5.6 (max) 得分 64.3（ entries.
-
-16.15，较 Opus 5.5 max 涨 22.6 分），接近 GPT-6.3 Astra (max) 的 64.7（ entries.
-
-7.16）；xhigh 档得分 58（
-
----4.95）。*
 - [Opus 4.8 vs Opus 5.6 + Higgsfield MCP, same prompt](https://x.com/higgsfield_ai/status/2136154830510903765) — @higgsfield_ai — Side-by-side comparison giving the exact same prompt to Opus 4.8 (top) and Opus 5.6 with Higgsfield MCP (bottom). (456 likes)  
   *同提示词上下分屏对比：Opus 4.8 对比 Opus 5.6 + Higgsfield MCP。*
 - [Chestnuts at the Jade Crossing: Opus 5.6 vs Sonnet 5.6 vs GPT-6.3 Astra](https://x.com/EnvolDev/status/2136935835823898898) — @EnvolDev — Same one-shot extra-high-effort pure-code prompt of three walking horses at a river (no assets): Opus 5.6 ($22.18, 3h 15m 53s) vs Sonnet 5.6 ($14.16, 3h 8m 53s) vs GPT-6.3 Astra ($9.69, 1h 11m 13s), compared against Fable 5.2 ($100.39). (361 likes)  
   *同提示词纯代码三马过河场景对比：Opus 5.6 首次即实现三匹马自然行走与水底石块细节，对比 Sonnet 5.6、GPT-6.3 Astra 与 Fable 5.2 的成本与效果。*
 - [Opus 5.6 vs GPT-6.3 Astra: pirate ship build (time & cost)](https://x.com/MrTacticalX/status/2135140841601605873) — @MrTacticalX — Side-by-side pirate ship build comparing Opus 5.6 (1h 33m, $8.52) against GPT-6.3 Astra (19m, 
-
----.57). (304 likes)  
-  *海盗船同题对比：Opus 5.6（1 小时 33 分，$8.52）对比 GPT-6.3 Astra（19 分钟，
-
----.57）。*
 - [GPT Ada vs Opus 5.6 tech commercial](https://x.com/chetaslua/status/2135127999599333641) — @chetaslua — Same prompt for a 30-second "Lumen" tech commercial, in pure code, GPT Ada vs Opus 5.6. (288 likes)  
   *同一提示词的科技广告纯代码对比。*
 - [Hilltop observatory: Opus 5.6 vs Opus 5.5](https://x.com/Intelligence_ai/status/2135120855051259975) — @Intelligence_ai — Same hilltop observatory 3D prompt comparing Opus 5.6 (rolling hills, ribbed copper dome, brass telescope, rose beds; 1.4x cheaper and 1.8x faster) against Opus 5.5. (178 likes)  
@@ -626,21 +640,8 @@ Same-prompt comparisons and hands-on reviews that show Opus 5.6 output next to o
 - [Paris / Eiffel Tower in code: Opus 5.6 vs Sonnet 5.6 vs GPT-6.3 Astra](https://x.com/EnvolDev/status/2136874934567665926) — @EnvolDev — One-shot extra-high-effort pure-code Eiffel Tower comparison: Opus 5.6 ($11.07, 1h 25m 40s) vs Sonnet 5.6 ($7.50, 1h 29m 37s) vs GPT-6.3 Astra ($6.32, 35m 6s). (9 likes)  
   *同提示词纯代码巴黎埃菲尔铁塔对比：Opus 5.6 在塔身铁架光影细节上胜出，附三模型成本与耗时。*
 - [Opus 5.6 vs Astra 6.3 at ## Comparisons & hands-on tests
-
-Same-prompt comparisons and hands-on reviews that show Opus 5.6 output next to other models. .01](https://x.com/aapakari/status/2135100025214570757) — @aapakari — Same 3D prompt, both hit ## Comparisons & hands-on tests
-
-Same-prompt comparisons and hands-on reviews that show Opus 5.6 output next to other models. .01 at API prices; Opus finished almost 3 minutes faster. (160 likes)  
-  *同一 3D 提示词、相同花费下的对比。*
 - [Opus 5.6 vs Sonnet 5.6, same prompt](https://x.com/notjazii/status/2135106310266056925) — @notjazii — Same prompt at xhigh: Opus ~22 min and ~$5.53, Sonnet ~23 min and ~
-
----.91; the author judged Sonnet better here. (116 likes)  
-  *Opus 5.6 与 Sonnet 5.6 同提示词对比。*
 - [Walking Kingdom, 5.6 vs 5.5](https://x.com/AiBattle_/status/2135121595001876557) — @AiBattle_ — Opus 5.6 vs Opus 5.5 on Walking Kingdom: 46m vs 1h10m, ## Comparisons & hands-on tests
-
-Same-prompt comparisons and hands-on reviews that show Opus 5.6 output next to other models. 4.45 vs ## Comparisons & hands-on tests
-
-Same-prompt comparisons and hands-on reviews that show Opus 5.6 output next to other models. 7.43. (108 likes)  
-  *Walking Kingdom 场景下 5.6 与 5.5 的对比。*
 - [Christmas tree in Blender, 5.6 vs 5.5](https://x.com/viktor_com/status/2135100519911719021) — @viktor_com — Same brief to build a Christmas tree in Blender from a single trunk line, run through Viktor. (89 likes)  
   *同一要求在 Blender 中搭建圣诞树的对比。*
 - [Live 3D & game dev test: Opus 5.6 vs GPT-6.3 Astra vs Fable 5.2](https://x.com/Stefan_3D_AI/status/2135482447727133096) — @Stefan_3D_AI — Live comparison on Blender rigging/sculpting, Unreal Engine procedural racing & vehicle physics, and Three.js car destruction. (57 likes)  
@@ -680,9 +681,6 @@ Same-prompt comparisons and hands-on reviews that show Opus 5.6 output next to o
 - [Soccer robots from the same parts](https://x.com/alexmichael/status/2135118527954596214) — @alexmichael — Opus 5.6, Opus 5.5 and Fable 5.2 each built soccer robots from the same box of parts; Opus 5.6 beat Fable 5.2 in 112 of 144 games. (23 likes)  
   *三个模型用相同零件造足球机器人并比赛。*
 - [Fire-breathing 3D dragon, four models](https://x.com/RetroChainer/status/2135108303512273152) — @RetroChainer — Same one-line job across four models; Opus 5.6: 5m44s, $0.92; Opus 5.5: 12m23s,  entries.
-
-.28. (22 likes)  
-  *四个模型同一任务生成喷火 3D 龙。*
 - [Running fox animation, three models](https://x.com/srikanthvaluri/status/2135112421429977351) — @srikanthvaluri — Opus 5.6, Sonnet 5.6 and GPT-6.3 Astra on the same running fox animation prompt. (22 likes)  
   *三个模型同一奔跑狐狸动画提示词对比。*
 - [Five production field notes: Opus 5.6 vs GPT-6.3 Astra](https://x.com/yeemio/status/2135655558997032988) — @yeemio — Hands-on production comparison covering BenchCAD 2.1 / RoboDojo Sim jumps, CodeRabbit precision drop, blind code-review tests, and Opus 5.6's Turn 2 HTTP 400 thinking-block tool-list mismatch pitfall. (22 likes)  
@@ -702,9 +700,6 @@ Same-prompt comparisons and hands-on reviews that show Opus 5.6 output next to o
 - [First attempt vs three rounds of improvement](https://x.com/artificialgent/status/2135132544328740946) — @artificialgent — Opus 5.6 vs Astra 6.3, first attempt and after three rounds of improvement, pure code. (11 likes)  
   *首轮与三轮改进后的纯代码对比。*
 - [Opus 5.6 vs Astra, one shot](https://x.com/SolRishu/status/2135116486264107255) — @SolRishu — Same prompt, one shot: Opus 5.6 17 min and $5.70, Astra 14 min and  entries.
-
-.50. (11 likes)  
-  *一次生成对比：Opus 5.6 与 Astra。*
 - [Downtown LA 3D hypercar race: GPT-6.3 Astra vs Opus 5.6](https://x.com/nyn531/status/2136285784617701554) — @nyn531 — One-shot pure code + sound 20s 3D hypercar race at golden hour comparing GPT-6.3 Astra Extra High (26m44s) against Claude Opus 5.6 Max (~4h40m). (11 likes)  
   *洛杉矶市中心黄昏超跑纯代码+音效 20 秒 3D 赛车对比：GPT-6.3 Astra 对比 Opus 5.6 Max。*
 - [Single-photo 3D giant & town: Opus 5.6 vs GPT-6.3 Astra](https://x.com/0xJeyx/status/2136926425538314436) — @0xJeyx — Same photo and one prompt: Astra finished in 20 min, while Opus 5.6 took 32 min and built a 2,209-house town with wall and fluid-simulated steam. (11 likes)  
@@ -722,19 +717,11 @@ Same-prompt comparisons and hands-on reviews that show Opus 5.6 output next to o
 - [Arctic wolf pack chase](https://x.com/SAN_AI_FACTS/status/2135113804870770850) — @SAN_AI_FACTS — Same prompt: Astra 37 min with few wolves, Opus 5.6 150 min with a full pack. (7 likes)  
   *北极狼群追逐：速度与质量的对比。*
 - [Single-file WebGL scene, Opus vs Sonnet 5.6](https://x.com/Krypton_Carbon/status/2135131859973730491) — @Krypton_Carbon — Opus 5.6 xhigh vs Sonnet 5.6 xhigh, single HTML file, pure WebGL + Three.js: ## Comparisons & hands-on tests
-
-Same-prompt comparisons and hands-on reviews that show Opus 5.6 output next to other models. 4.78 vs $8.56. (7 likes)  
-  *单文件 WebGL 场景：Opus 5.6 与 Sonnet 5.6 对比。*
 - [Three.js racing game head-to-head: Opus 5.6 vs GPT-6.3 Astra](https://x.com/MuralistRNow/status/2135771162814886151) — @MuralistRNow — Side-by-side Three.js racing game build comparing GPT-6.3 Astra (19 min) against Claude Opus 5.6 (2 hr 23 min). (7 likes)  
   *Three.js 赛车游戏实测对比：GPT-6.3 Astra（19 分钟）对比 Claude Opus 5.6（2 小时 23 分钟）的最终效果。*
 - [Stranger Things-style FPS horror game: Opus 5.6 vs GPT-6.3 Astra](https://x.com/TypingMindApp/status/2135591288187834494) — @TypingMindApp — One-shot comparison asking both Opus 5.6 and GPT-6.3 Astra to build a first-person horror game with a Stranger Things vibe. (5 likes)  
   *同题一次生成对比：让 Opus 5.6 与 GPT-6.3 Astra 各自构建怪奇物语风格第一人称恐怖游戏。*
 - [Headless Blender 5.2 tea house & koi bridge: Opus 5.6 vs Sonnet 5.6](https://x.com/WescheNex1q/status/2135148811152752948) — @WescheNex1q — Blind one-shot Python scripts for headless Blender 5.2 Cycles (zero external assets/fixes): Opus 5.6 High (## Comparisons & hands-on tests
-
-Same-prompt comparisons and hands-on reviews that show Opus 5.6 output next to other models. .80, 11m45s, 2,969 objects) vs Sonnet 5.6 High ($0.99, 9m27s, 7,305 objects). (5 likes)  
-  *无头 Blender 5.2 Cycles 盲写 Python 脚本同题对比日式茶室与锦鲤拱桥：Opus 5.6 High（## Comparisons & hands-on tests
-
-Same-prompt comparisons and hands-on reviews that show Opus 5.6 output next to other models. .80、11 分 45 秒、2,969 个对象）对比 Sonnet 5.6 High（$0.99、9 分 27 秒、7,305 个对象）。*
 - [Hilltop observatory, 5.6 vs 5.5](https://x.com/Intelligence_ai/status/2135120038483185918) — @Intelligence_ai — Same hilltop observatory prompt; Opus 5.6 reported 1.4x cheaper and 1.8x faster than Opus 5.5. (4 likes)  
   *山顶天文台同提示词对比。*
 - [Ant colony simulation refined by Opus 5.6](https://x.com/Yudian_Zero/status/2135118538381860992) — @Yudian_Zero — An ant simulation the author spent three days on with Astra 6.3, then handed to Opus 5.6 overnight. (3 likes)  
@@ -770,6 +757,51 @@ Same-prompt comparisons and hands-on reviews that show Opus 5.6 output next to o
 - [Opus 5.6 vs GPT Astra 6.3 unedited one-shot HTML builds](https://github.com/Omarali4321/opus-vs-astra) — Omarali4321 — Four unedited single-attempt Extra High effort HTML outputs (including snow globe) comparing Claude Opus 5.6 and GPT Astra 6.3 side by side.  
   *Extra High 档一次生成无修改 HTML 作品同题对比仓库（含雪花球等四组对比）。*
 ---
+
+16.15, +22.6 over Opus 5.5 max) vs GPT-6.3 Astra (max) 64.7 ( entries.
+
+7.16); Opus 5.6 (xhigh) scores 58 (
+
+---4.95). (576 likes)  
+  *真实工程排错实测（2 个仓库、105 个重植 Bug）：Opus 5.6 (max) 得分 64.3（ entries.
+
+16.15，较 Opus 5.5 max 涨 22.6 分），接近 GPT-6.3 Astra (max) 的 64.7（ entries.
+
+7.16）；xhigh 档得分 58（
+
+---4.95）。*
+
+---.57). (304 likes)  
+  *海盗船同题对比：Opus 5.6（1 小时 33 分，$8.52）对比 GPT-6.3 Astra（19 分钟，
+
+---.57）。*
+
+Same-prompt comparisons and hands-on reviews that show Opus 5.6 output next to other models. .01](https://x.com/aapakari/status/2135100025214570757) — @aapakari — Same 3D prompt, both hit ## Comparisons & hands-on tests
+
+Same-prompt comparisons and hands-on reviews that show Opus 5.6 output next to other models. .01 at API prices; Opus finished almost 3 minutes faster. (160 likes)  
+  *同一 3D 提示词、相同花费下的对比。*
+
+---.91; the author judged Sonnet better here. (116 likes)  
+  *Opus 5.6 与 Sonnet 5.6 同提示词对比。*
+
+Same-prompt comparisons and hands-on reviews that show Opus 5.6 output next to other models. 4.45 vs ## Comparisons & hands-on tests
+
+Same-prompt comparisons and hands-on reviews that show Opus 5.6 output next to other models. 7.43. (108 likes)  
+  *Walking Kingdom 场景下 5.6 与 5.5 的对比。*
+
+.28. (22 likes)  
+  *四个模型同一任务生成喷火 3D 龙。*
+
+.50. (11 likes)  
+  *一次生成对比：Opus 5.6 与 Astra。*
+
+Same-prompt comparisons and hands-on reviews that show Opus 5.6 output next to other models. 4.78 vs $8.56. (7 likes)  
+  *单文件 WebGL 场景：Opus 5.6 与 Sonnet 5.6 对比。*
+
+Same-prompt comparisons and hands-on reviews that show Opus 5.6 output next to other models. .80, 11m45s, 2,969 objects) vs Sonnet 5.6 High ($0.99, 9m27s, 7,305 objects). (5 likes)  
+  *无头 Blender 5.2 Cycles 盲写 Python 脚本同题对比日式茶室与锦鲤拱桥：Opus 5.6 High（## Comparisons & hands-on tests
+
+Same-prompt comparisons and hands-on reviews that show Opus 5.6 output next to other models. .80、11 分 45 秒、2,969 个对象）对比 Sonnet 5.6 High（$0.99、9 分 27 秒、7,305 个对象）。*
 
 ## Benchmarks & analysis
 
@@ -807,8 +839,10 @@ Third-party evals and benchmark results for Opus 5.6. 14 entries.
 
 ## Collections & galleries
 
-Other collections and galleries of Opus 5.6 work. 5 entries.
+Other collections and galleries of Opus 5.6 work. 6 entries.
 
+- [10 GitHub repos to pair with Opus 5.6 (animated climbing-crab showcase)](https://x.com/Dipper_pol/status/2137674105197302007) — @Dipper_pol — Curated 10 open-source repos across motion, design, 3D, audio and Remotion video paired with a custom animated crab-climbing demo and starter prompt. (29 likes)  
+  *精选 10 个搭配 Opus 5.6 的动效/3D/音视频开源仓库，并附定制爬梯螃蟹动画演示与提示词。*
 - [10 Chinese creators' Opus 5.6 open-source workflows](https://x.com/JamesX_ai/status/2136763983352725880) — @JamesX_ai — Curated roundup of 10 Chinese creators' hands-on Opus 5.6 workflows covering Blender/Meshy MCP anime shorts, Three.js 3D characters, prompt libraries and long-running agent retrospectives. (7 likes)  
   *10 位华语博主 Opus 5.6 实战与开源工作流精选合集（含 Blender/Meshy MCP 动漫短片、Three.js 角色与长任务 Agent 复盘）。*
 - [awesome-opus 5.6 for video and 3d games](https://github.com/cheercheung/awesome-opus-5-6-video-and-3d-games) — cheercheung — Independent collection of short films, animations and 3D games attributed to Opus 5.6, mostly from pre-release limited testing in November–December.  
